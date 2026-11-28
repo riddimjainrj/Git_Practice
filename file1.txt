@@ -1,2 +1,17 @@
 Git practice first file
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
 updated locally
+=======
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
+=======
+updated locally
+Temporary changes
+>>>>>>> Stashed changes
+Temporary changes
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
